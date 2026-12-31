@@ -82,7 +82,7 @@ jobs:
           pnpm-version: ""
       - name: Release
         id: changesets
-        uses: changesets/action@v2.1.2
+        uses: changesets/action@v2.2.0
         with:
           publish: pnpm ci:publish
           version: pnpm ci:version
